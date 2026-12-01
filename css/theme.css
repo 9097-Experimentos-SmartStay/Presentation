@@ -530,6 +530,10 @@ body {
   background: rgba(96, 165, 250, 0.16);
 }
 
+.roadmap-text {
+  text-align: left;
+}
+
 .roadmap-text h3 {
   font-size: 0.94rem !important;
   font-weight: 700 !important;
