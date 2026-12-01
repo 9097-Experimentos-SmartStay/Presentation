@@ -390,25 +390,37 @@
             <div class="glass-card">
               <h3>US-60: Short demo request form variant <span class="badge badge-orange">EP-06</span></h3>
               <p><strong>As an</strong> interested visitor, <strong>I want</strong> to request a demo filling only name, email and hotel name <strong>so that</strong> I start without a long form.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> En variante B solo 4 campos son obligatorios; mantiene validaciones de variante A y persistencia de variante en el navegador.</p>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Variante B: solo 4 campos obligatorios · 2) Mismas validaciones que A + confirmación · 3) Persistencia de variante por navegador.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-61: Landing page event tracking <span class="badge badge-accent">EP-04</span></h3>
               <p><strong>As a</strong> product owner, <strong>I want</strong> to record anonymous view and form events with variant <strong>so that</strong> I calculate demo conversion.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Registra <code>landing_viewed</code>, <code>demo_section_reached</code> y <code>demo_form_viewed</code> una vez por visita, sin PII y tolerante a fallos.</p>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Emite <code>landing_viewed</code>, <code>demo_section_reached</code>, <code>demo_form_viewed</code> · 2) Sin PII (solo ID anónimo) · 3) Tolerante a fallos del servicio.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-62: Variant assignment service <span class="badge badge-accent">EP-04</span></h3>
               <p><strong>As a</strong> product owner, <strong>I want</strong> random and consistent 50/50 variant assignment <strong>so that</strong> experiment groups are comparable.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Reparto 50/50 estable por usuario/visitante; si el experimento está inactivo, muestra control sin registrar variante.</p>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Reparto balanceado 50/50 · 2) Asignación estable al regresar · 3) Si el experimento está inactivo, muestra control sin registrar.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-63: Booking summary before confirmation <span class="badge badge-blue">EP-03</span></h3>
               <p><strong>As a</strong> guest, <strong>I want</strong> to see dates, nights, nightly price and total before confirming <strong>so that</strong> I book with confidence.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> El total del resumen coincide con la reserva creada y al retroceder para editar fechas se conserva la selección.</p>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Resumen previo con noches y total · 2) Total idéntico al de la reserva creada · 3) Al volver para editar fechas conserva selección.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -430,25 +442,37 @@
             <div class="glass-card">
               <h3>US-64: Booking flow event tracking <span class="badge badge-accent">EP-04</span></h3>
               <p><strong>As a</strong> product owner, <strong>I want</strong> to record start and completion of a booking <strong>so that</strong> I calculate completion rate and time to book.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Emite <code>booking_flow_started</code> y <code>booking_created</code> en Web y Móvil identificando el producto de origen.</p>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Registra <code>booking_flow_started</code> y <code>booking_created</code> · 2) Si abandona solo queda inicio · 3) Mismos eventos en Web y Móvil.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-65: Room status filter &amp; quick change <span class="badge badge-blue">EP-02</span></h3>
               <p><strong>As a</strong> hotel staff member, <strong>I want</strong> to filter the room map by status and update from the map <strong>so that</strong> I work faster.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Conteos visibles por estado, cambio rápido con reglas de transición del backend y rechazo explicativo si es inválida.</p>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Filtro por estado con conteos visibles · 2) Cambio rápido desde el menú · 3) Rechaza transiciones inválidas explicando la causa.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-66: Room task timing instrumentation <span class="badge badge-accent">EP-04</span></h3>
               <p><strong>As a</strong> product owner, <strong>I want</strong> to record duration and outcome of room changes <strong>so that</strong> I measure update time.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Emite <code>room_status_changed</code> (origen, destino, duración, variante) y <code>room_status_change_rejected</code> con código de error.</p>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Emite <code>room_status_changed</code> con origen, destino, duración y variante · 2) Registra <code>room_status_change_rejected</code> con código de error.</p>
+              </div>
             </div>
 
             <div class="glass-card">
               <h3>US-67: Experiment metrics report <span class="badge badge-orange">EP-04</span></h3>
               <p><strong>As a</strong> product owner, <strong>I want</strong> a report of each metric split by variant <strong>so that</strong> I analyze experiment results.</p>
-              <p class="story-gherkin"><strong>Gherkin:</strong> Entrega tamaño de muestra, métrica principal y guardrails; avisa si no alcanza muestra y restringe acceso a admins.</p>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Criterios Gherkin</span>
+                <p>1) Muestra n, métrica principal y guardrails por variante · 2) Avisa si no alcanza muestra · 3) Acceso restringido a administradores.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -466,7 +490,7 @@
             <p class="slide-subtitle">Ordenado por dependencia experimental: 1–4 prerrequisitos de medición, 5–7 variantes y 8 reporte de análisis.</p>
           </div>
 
-          <table class="data-table anim-item">
+          <table class="data-table data-table--roomy anim-item">
             <thead>
               <tr>
                 <th>Orden</th>
@@ -520,6 +544,25 @@
               </tr>
             </tbody>
           </table>
+
+          <div class="summary-strip anim-item">
+            <div class="summary-chip">
+              <strong style="color:var(--accent);">26 Story Points</strong>
+              <span>Total estimado del backlog experimental (escala 1/2/3/5/8).</span>
+            </div>
+            <div class="summary-chip">
+              <strong>11 pts · Medición (1–4)</strong>
+              <span><code>US-62, 61, 64, 66</code> habilitan asignación y telemetría previa.</span>
+            </div>
+            <div class="summary-chip">
+              <strong>10 pts · Variantes (5–7)</strong>
+              <span><code>US-60, 63, 65</code> implementan las experiencias B de E-01..E-03.</span>
+            </div>
+            <div class="summary-chip">
+              <strong style="color:#fdba74;">5 pts · Reporte (8)</strong>
+              <span><code>US-67</code> consolida métricas principales y guardrails por variante.</span>
+            </div>
+          </div>
         </div>
         <aside class="notes">
           El To-Be Product Backlog suma 26 Story Points. Prioriza primero la infraestructura de medición y asignación (11 pts) antes de las variantes (15 pts).
@@ -535,7 +578,7 @@
             <p class="slide-subtitle">Cada variante experimental recorre el pipeline de Cap. VI–VII y se activa en producción mediante US-62.</p>
           </div>
 
-          <div class="flow-grid anim-flow">
+          <div class="flow-grid anim-flow" style="flex:1; align-content:stretch;">
             <div class="flow-step">
               <span class="flow-num">1</span>
               <strong>Rama Feature</strong>
@@ -578,8 +621,15 @@
             </div>
           </div>
 
-          <div class="glass-card glass-card--orange anim-item">
-            <p><strong>Nota de plataforma móvil:</strong> La app Flutter tiene compilación y distribución manual (APK), por lo que la instrumentación de <code>US-64</code> llega a los usuarios al distribuir una nueva versión.</p>
+          <div class="grid-2 anim-item" style="flex:0 0 auto;">
+            <div class="glass-card glass-card--accent">
+              <h3>Automatización Web &amp; API <span class="badge badge-accent">CI/CD</span></h3>
+              <p>Backend en Render (<code>checksPass</code> + Docker firmado) y Web/Landing en Vercel con vistas previas por PR.</p>
+            </div>
+            <div class="glass-card glass-card--orange">
+              <h3>Plataforma Móvil (Flutter) <span class="badge badge-orange">Manual APK</span></h3>
+              <p>Compilación y distribución manual; la instrumentación de <code>US-64</code> llega al distribuir un nuevo APK.</p>
+            </div>
           </div>
         </div>
         <aside class="notes">
@@ -610,6 +660,10 @@
                   <tr><td><strong>US-66</strong></td><td>T-66.1 Medir cambio de estado · T-66.2 Registrar rechazos</td><td>5 h</td></tr>
                 </tbody>
               </table>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Objetivo y Entregable Sprint 4</span>
+                <p><strong>11 tareas · 38 horas:</strong> Despliega el servicio de asignación 50/50 y la telemetría anónima en Landing, Web y Flutter para medir líneas base.</p>
+              </div>
             </div>
 
             <div class="glass-card glass-card--orange">
@@ -625,6 +679,10 @@
                   <tr><td><strong>US-67</strong></td><td>T-67.1 Calcular métricas por variante · T-67.2 Restringir acceso admin</td><td>8 h</td></tr>
                 </tbody>
               </table>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Objetivo y Entregable Sprint 5</span>
+                <p><strong>9 tareas · 35 horas:</strong> Activa las variantes B de <code>E-01</code>, <code>E-02</code> y <code>E-03</code> en producción y habilita el reporte administrativo de métricas.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -735,11 +793,10 @@
                   <tr><td>Verona Flores, Ítalo</td><td>0</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
                 </tbody>
               </table>
-              <ul>
-                <li><strong>Backend (6):</strong> PRs #14 y #15 a <code>main</code> (parche <code>MySqlConnector</code>, contenedor MySQL CI, tests BDD).</li>
-                <li><strong>Frontend (3) &amp; Móvil (2):</strong> Vitest + tests de integración contra backend real.</li>
-                <li><strong>Acción correctiva:</strong> Repartir las tareas de Sprint 4 y 5 entre todo el equipo.</li>
-              </ul>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Distribución y Acción Correctiva</span>
+                <p><strong>6 Backend</strong> (PRs #14 y #15: MySQL CI, <code>MySqlConnector</code>, BDD) · <strong>3 Frontend</strong> (Vitest) · <strong>2 Mobile</strong> (integración). <strong>Meta TB2:</strong> repartir Sprint 4 y 5 entre los 5 integrantes.</p>
+              </div>
             </div>
 
             <div class="grid-2" style="gap:8px;">
@@ -789,6 +846,10 @@
                   <tr><td>4</td><td>Intentar transición inválida y explicar mensaje</td><td>M-06, comprensión</td></tr>
                 </tbody>
               </table>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Preguntas de Cierre &amp; Protocolo (6 mediciones/persona)</span>
+                <p>¿Cuál versión resultó más rápida y por qué? · ¿En qué momento dudaste? · ¿Te preocupa cambiar un estado por error en turno con muchos huéspedes?</p>
+              </div>
             </div>
 
             <div class="glass-card glass-card--orange">
@@ -803,6 +864,10 @@
                   <tr><td>4</td><td>Reservar en otras fechas (segunda variante)</td><td>M-03, M-04, errores</td></tr>
                 </tbody>
               </table>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Preguntas de Cierre (No suma a los 304 de prueba A/B)</span>
+                <p>¿Qué dato te faltó antes de confirmar? · ¿En qué versión confiaste más en el total? · ¿Qué te haría abandonar la reserva?</p>
+              </div>
             </div>
           </div>
         </div>
@@ -835,7 +900,7 @@
             </div>
           </div>
 
-          <table class="data-table anim-item">
+          <table class="data-table data-table--roomy anim-item">
             <thead>
               <tr><th>Condición observada</th><th>Criterio E-01 / E-02</th><th>Criterio E-03</th><th>Decisión</th></tr>
             </thead>
@@ -848,6 +913,25 @@
               <tr><td><code>p &lt; 0.05</code> a favor y meta lograda</td><td>E-01 ≥ 20% (+10) | E-02 ≥ 75% (+15)</td><td>Ahorro <code>d̄ ≥ 15 s</code></td><td><strong>Adoptar B</strong> como versión por defecto</td></tr>
             </tbody>
           </table>
+
+          <div class="summary-strip anim-item">
+            <div class="summary-chip">
+              <strong style="color:var(--accent);">α = 0.05 (2 colas)</strong>
+              <span>Se informa diferencia, IC 95% y p-valor exacto (Kohavi et al.).</span>
+            </div>
+            <div class="summary-chip">
+              <strong>Muestra Obligatoria</strong>
+              <span>Sin decisión antes de alcanzar <code>n</code> planificado.</span>
+            </div>
+            <div class="summary-chip">
+              <strong>Control 50/50</strong>
+              <span>Verificar balance de asignación antes de comparar.</span>
+            </div>
+            <div class="summary-chip">
+              <strong style="color:#fdba74;">Guardrail Bloqueante</strong>
+              <span>Métrica de control deteriorada impide adoptar B.</span>
+            </div>
+          </div>
         </div>
         <aside class="notes">
           Reglas estadísticas y matriz de decisión definidas antes de recolectar datos (Kohavi et al., 2020; Student, 1908; Wilcoxon, 1945).
@@ -867,26 +951,50 @@
             <div class="glass-card">
               <h3>1. Tráfico Bajo <span class="badge badge-orange">Externa</span></h3>
               <p>Producto en etapa temprana: alcanzar 398 visitantes y 304 huéspedes puede tomar semanas y exponerse a cambios de temporada.</p>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>No detener antes de alcanzar la muestra planificada (<code>8.2.5</code>).</p>
+              </div>
             </div>
             <div class="glass-card">
               <h3>2. Novedad y Aprendizaje <span class="badge badge-blue">Interna</span></h3>
-              <p>En E-03 la segunda variante se beneficia de la práctica previa; se mitiga alternando el orden de inicio (A→B vs B→A).</p>
+              <p>En E-03 la segunda variante se beneficia de la práctica previa al repetir tareas equivalentes.</p>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>Alternar orden de inicio entre participantes (50% A→B y 50% B→A).</p>
+              </div>
             </div>
             <div class="glass-card">
               <h3>3. Muestra No Independiente <span class="badge badge-orange">Estadística</span></h3>
-              <p>63 tareas provienen de 10–15 personas; se contrasta la prueba <em>t</em> pareada usando el promedio agregado por persona.</p>
+              <p>63 tareas de E-03 provienen de 10–15 personas, por lo que no son observaciones independientes.</p>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>Contrastar la prueba <em>t</em> pareada usando el promedio agregado por persona.</p>
+              </div>
             </div>
             <div class="glass-card">
               <h3>4. Representatividad <span class="badge badge-blue">Externa</span></h3>
-              <p>Participantes en sesiones moderadas pueden comportarse distinto al trabajo o viaje real bajo presión.</p>
+              <p>Quienes participan en sesiones moderadas pueden comportarse distinto al trabajo o viaje real.</p>
+              <div class="sub-panel sub-panel--blue" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>Complementar sesiones cualitativas con telemetría en producción (E-01/E-02).</p>
+              </div>
             </div>
             <div class="glass-card">
               <h3>5. Instrumentación <span class="badge badge-accent">Constructo</span></h3>
-              <p>El identificador anónimo en navegador se pierde al cambiar de dispositivo o borrar datos, pudiendo sesgar la conversión.</p>
+              <p>El ID anónimo en navegador se pierde al cambiar de dispositivo o borrar datos, sesgando la tasa.</p>
+              <div class="sub-panel" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>Usar ID de usuario autenticado en Web App y pruebas de tolerancia a fallos.</p>
+              </div>
             </div>
             <div class="glass-card glass-card--orange">
               <h3>6. Arranque en Frío (Render) <span class="badge badge-orange">Técnica</span></h3>
-              <p>El plan gratuito suspende la API; el <em>cold start</em> de ~26 s puede inflar tiempos (<code>M-04</code>, <code>M-05</code>) o causar abandonos ajenos a la UI.</p>
+              <p>El plan gratuito suspende la API; el <em>cold start</em> de ~26 s infla tiempos (<code>M-04</code>, <code>M-05</code>) o causa abandonos.</p>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Mitigación</span>
+                <p>Monitoreo con <code>scheduler.yml</code> y pre-calentamiento antes de sesiones.</p>
+              </div>
             </div>
           </div>
         </div>
@@ -905,34 +1013,45 @@
           </div>
 
           <div class="grid-asym anim-item">
-            <table class="data-table">
-              <thead>
-                <tr><th>ID</th><th>C / R / I / N</th><th>Prioridad</th><th>Foco / Estado actual</th></tr>
-              </thead>
-              <tbody>
-                <tr><td><strong>Q-05</strong></td><td>1 / 4 / 5 / 4</td><td><strong>18</strong></td><td>Línea base de conversión en Landing Page</td></tr>
-                <tr><td><strong>Q-01</strong></td><td>3 / 4 / 5 / 5</td><td><strong>17</strong></td><td>Formulario de demo corto (<code>E-01</code>)</td></tr>
-                <tr><td><strong>Q-06</strong></td><td>2 / 4 / 5 / 4</td><td><strong>17</strong></td><td>Línea base de finalización de reserva</td></tr>
-                <tr><td><strong>Q-02</strong></td><td>3 / 3 / 5 / 4</td><td><strong>15</strong></td><td>Resumen de reserva antes de confirmar (<code>E-02</code>)</td></tr>
-                <tr><td><strong>Q-03</strong></td><td>3 / 3 / 4 / 5</td><td><strong>15</strong></td><td>Filtros y cambio rápido en mapa (<code>E-03</code>)</td></tr>
-                <tr><td><strong>Q-07</strong></td><td>2 / 3 / 4 / 3</td><td><strong>14</strong></td><td>Línea base de tiempo en mapa de habitaciones</td></tr>
-                <tr><td><strong>Q-04</strong></td><td>3 / 2 / 3 / 4</td><td><strong>12</strong></td><td>LCP móvil &lt; 2.5 s (pospuesta hasta tener US-61)</td></tr>
-              </tbody>
-            </table>
+            <div style="display:flex; flex-direction:column; gap:10px;">
+              <table class="data-table data-table--roomy">
+                <thead>
+                  <tr><th>ID</th><th>C / R / I / N</th><th>Prioridad</th><th>Foco / Estado actual</th></tr>
+                </thead>
+                <tbody>
+                  <tr><td><strong>Q-05</strong></td><td>1 / 4 / 5 / 4</td><td><strong>18</strong></td><td>Línea base de conversión en Landing Page</td></tr>
+                  <tr><td><strong>Q-01</strong></td><td>3 / 4 / 5 / 5</td><td><strong>17</strong></td><td>Formulario de demo corto (<code>E-01</code>)</td></tr>
+                  <tr><td><strong>Q-06</strong></td><td>2 / 4 / 5 / 4</td><td><strong>17</strong></td><td>Línea base de finalización de reserva</td></tr>
+                  <tr><td><strong>Q-02</strong></td><td>3 / 3 / 5 / 4</td><td><strong>15</strong></td><td>Resumen de reserva antes de confirmar (<code>E-02</code>)</td></tr>
+                  <tr><td><strong>Q-03</strong></td><td>3 / 3 / 4 / 5</td><td><strong>15</strong></td><td>Filtros y cambio rápido en mapa (<code>E-03</code>)</td></tr>
+                  <tr><td><strong>Q-07</strong></td><td>2 / 3 / 4 / 3</td><td><strong>14</strong></td><td>Línea base de tiempo en mapa de habitaciones</td></tr>
+                  <tr><td><strong>Q-04</strong></td><td>3 / 2 / 3 / 4</td><td><strong>12</strong></td><td>LCP móvil &lt; 2.5 s (pospuesta hasta tener US-61)</td></tr>
+                </tbody>
+              </table>
+              <div class="sub-panel sub-panel--blue">
+                <span class="sub-panel-title">Fórmula de Priorización</span>
+                <p><strong>Prioridad = (6 − Confianza) + Riesgo + Impacto + Interés</strong> — Estado actual: sin cambios hasta completar la muestra.</p>
+              </div>
+            </div>
 
-            <div class="glass-card">
+            <div class="glass-card" style="justify-content:space-between;">
               <h3>Reglas de Re-puntuación y Reingreso <span class="badge badge-accent">8.4.2</span></h3>
-              <ul>
-                <li><strong>Confirmada:</strong> Confianza (C) sube hasta 5; Riesgo (R) e Interés (N) bajan.</li>
-                <li><strong>No confirmada:</strong> C sube (efecto descartado); se abre nueva pregunta causal.</li>
-                <li><strong>No concluyente / No ejecutado:</strong> Sin cambios (regla vigente hoy).</li>
-              </ul>
-              <p style="margin-top:4px;"><strong>Reingreso de pendientes:</strong></p>
-              <ul>
-                <li><code>Q-04</code>: al activar tracking <code>US-61</code>.</li>
-                <li><code>R-04</code> (control IoT): al pasar de <code>IoTEmulator</code> a hardware/prototipo real.</li>
-                <li><code>R-05</code> (check-in digital -40%): al reingresar al backlog y medir línea base.</li>
-              </ul>
+              <div class="sub-panel">
+                <span class="sub-panel-title">Reglas tras el Experimento</span>
+                <ul>
+                  <li><strong>Confirmada:</strong> Confianza (C) sube hasta 5; Riesgo (R) e Interés (N) bajan.</li>
+                  <li><strong>No confirmada:</strong> C sube (efecto descartado); se abre nueva pregunta causal.</li>
+                  <li><strong>No concluyente / No ejecutado:</strong> Sin cambios (regla vigente hoy).</li>
+                </ul>
+              </div>
+              <div class="sub-panel sub-panel--orange">
+                <span class="sub-panel-title">Condiciones de Reingreso al Backlog</span>
+                <ul>
+                  <li><code>Q-04</code> (LCP &lt; 2.5 s): al activar tracking <code>US-61</code> en landing.</li>
+                  <li><code>R-04</code> (control IoT): al pasar de <code>IoTEmulator</code> a prototipo real.</li>
+                  <li><code>R-05</code> (check-in digital -40%): al reingresar al backlog y medir línea base.</li>
+                </ul>
+              </div>
             </div>
           </div>
         </div>
@@ -960,7 +1079,7 @@
             <div class="flow-step"><span class="flow-num">7</span><strong>Re-puntuar</strong><span>Siguiente pregunta</span></div>
           </div>
 
-          <table class="data-table anim-item">
+          <table class="data-table data-table--roomy anim-item">
             <thead>
               <tr><th>Exp.</th><th>Si se confirma → Decisión y siguiente paso</th><th>Si NO se confirma → Decisión y siguiente paso</th></tr>
             </thead>
@@ -982,6 +1101,21 @@
               </tr>
             </tbody>
           </table>
+
+          <div class="summary-strip summary-strip--3 anim-item">
+            <div class="summary-chip">
+              <strong style="color:var(--accent);">Pre-registro Sin Sesgo</strong>
+              <span>Los dos escenarios de decisión se redactan antes de medir.</span>
+            </div>
+            <div class="summary-chip">
+              <strong>Evidencia en Shareback</strong>
+              <span>Reporte de métricas, capturas de variantes y video de sesión.</span>
+            </div>
+            <div class="summary-chip">
+              <strong style="color:#fdba74;">Cierre del Ciclo</strong>
+              <span>Cada resultado genera aprendizaje, responsable y nueva pregunta.</span>
+            </div>
+          </div>
         </div>
         <aside class="notes">
           Flujo de aprendizaje continuo (Shareback) y matriz de escenarios pre-acordados para E-01, E-02 y E-03.
@@ -1000,20 +1134,33 @@
           <div class="grid-2 anim-item">
             <div class="glass-card glass-card--orange" style="gap:12px;">
               <h3>8.6.1. About-the-Product Intro Video <span class="badge badge-orange">07:18</span></h3>
-              <p>Demostración funcional publicada del sistema actual: inicio de sesión, panel administrativo, gestión de habitaciones y flujo de reservas.</p>
-              <ul>
-                <li><strong>Estado:</strong> Publicado (sin variantes To-Be aún).</li>
-                <li><strong>Brecha Anexo C:</strong> El enunciado solicita <strong>1 a 3 minutos</strong> con al menos una opinión por segmento objetivo; requiere edición previa al lanzamiento.</li>
-              </ul>
+              <p>Demostración funcional publicada del sistema actual (Sección 5.3) previa a la incorporación de variantes To-Be.</p>
+              <div class="chip-grid">
+                <div class="feature-chip">🔐 Inicio de sesión y 2FA</div>
+                <div class="feature-chip">📊 Panel del administrador</div>
+                <div class="feature-chip">🛏️ Gestión de habitaciones</div>
+                <div class="feature-chip">📅 Flujo de reservas</div>
+              </div>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Brecha frente a Anexo C</span>
+                <p><strong>Duración actual: 07:18</strong> vs <strong>Meta: 1 a 3 minutos</strong> con al menos un testimonio por segmento objetivo antes del lanzamiento.</p>
+              </div>
             </div>
 
-            <div class="glass-card glass-card--accent" style="gap:12px;">
+            <div class="glass-card glass-card--accent" style="gap:10px;">
               <h3>Ética, Impacto y Roadmap TB2 <span class="badge badge-accent">Release Review</span></h3>
-              <ul>
-                <li><strong>Seguridad y Privacidad:</strong> 2FA, bloqueo tras 5 intentos, eventos anónimos sin PII (Ley N.º 29733); pendiente retirar contraseña de respaldo en <code>AppDbContextFactory</code>.</li>
-                <li><strong>Accesibilidad y Globalización:</strong> Subir login web (88 → ≥ 90) y publicar Términos y Condiciones (hosting en Render Oregon y Vercel).</li>
-                <li><strong>Próximo paso técnico:</strong> Ejecutar Sprint 4 (<code>US-62, 61, 64, 66</code>), medir líneas base (<code>Q-05..07</code>), activar Sprint 5 y correr entrevistas <code>8.3.4</code>.</li>
-              </ul>
+              <div class="sub-panel">
+                <span class="sub-panel-title">Seguridad y Privacidad (Ley N.º 29733)</span>
+                <p>2FA, bloqueo tras 5 intentos y eventos anónimos sin PII; pendiente retirar contraseña de respaldo en <code>AppDbContextFactory</code>.</p>
+              </div>
+              <div class="sub-panel sub-panel--blue">
+                <span class="sub-panel-title">Accesibilidad y Globalización</span>
+                <p>Elevar login web (Lighthouse 88 → ≥ 90) y publicar Términos y Condiciones (hosting en Render Oregon y Vercel).</p>
+              </div>
+              <div class="sub-panel sub-panel--orange" style="margin-top:auto;">
+                <span class="sub-panel-title">Roadmap Técnico Inmediato</span>
+                <p>Ejecutar Sprint 4 (<code>US-62, 61, 64, 66</code>) → medir líneas base (<code>Q-05..07</code>) → activar Sprint 5 y entrevistas <code>8.3.4</code>.</p>
+              </div>
             </div>
           </div>
         </div>

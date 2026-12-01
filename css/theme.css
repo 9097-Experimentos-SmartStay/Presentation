@@ -697,7 +697,7 @@ body {
 }
 
 .glass-card h3 {
-  font-size: 1.0rem !important;
+  font-size: 1.05rem !important;
   font-weight: 700 !important;
   margin: 0 !important;
   color: var(--white);
@@ -709,9 +709,9 @@ body {
 
 .glass-card p,
 .glass-card li {
-  font-size: 0.78rem;
+  font-size: 0.83rem;
   color: #dbe4f3;
-  line-height: 1.48;
+  line-height: 1.5;
   margin: 0;
 }
 
@@ -873,8 +873,12 @@ body {
   max-height: 245px;
 }
 
+.grid-asym .grid-2 .media-frame {
+  padding: 6px;
+}
+
 .grid-asym .grid-2 .media-frame img {
-  max-height: 175px;
+  max-height: 195px;
 }
 
 .media-caption {
@@ -928,13 +932,109 @@ body {
 
 /* User Stories */
 .story-gherkin {
-  font-size: 0.72rem !important;
+  font-size: 0.76rem !important;
   color: #cbd5e1 !important;
-  background: rgba(9, 14, 36, 0.52);
+  background: rgba(9, 14, 36, 0.56);
   border-left: 3px solid var(--accent);
-  padding: 7px 10px;
-  border-radius: 0 6px 6px 0;
+  padding: 9px 12px;
+  border-radius: 0 8px 8px 0;
   margin-top: auto !important;
+  line-height: 1.45 !important;
+}
+
+/* Tablas amplias para láminas protagonizadas por tabla */
+.data-table--roomy {
+  font-size: 0.78rem;
+}
+
+.data-table--roomy th {
+  padding: 10px 13px;
+}
+
+.data-table--roomy td {
+  padding: 9px 13px;
+  line-height: 1.42;
+}
+
+/* Sub-paneles internos para eliminar huecos vacíos en tarjetas */
+.sub-panel {
+  background: rgba(9, 14, 36, 0.54);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 10px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.sub-panel-title {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.sub-panel--orange .sub-panel-title {
+  color: #fdba74;
+}
+
+.sub-panel--blue .sub-panel-title {
+  color: #93c5fd;
+}
+
+/* Franja inferior de resumen / KPIs */
+.summary-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: auto;
+}
+
+.summary-strip--3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.summary-chip {
+  background: rgba(16, 26, 68, 0.72);
+  border: 1px solid rgba(255, 255, 255, 0.13);
+  border-radius: 11px;
+  padding: 10px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.summary-chip strong {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.92rem;
+  color: var(--white);
+}
+
+.summary-chip span {
+  font-size: 0.7rem;
+  color: var(--text-muted);
+  line-height: 1.35;
+}
+
+/* Chips de características (Slide 21) */
+.chip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.feature-chip {
+  background: rgba(9, 14, 36, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.11);
+  border-radius: 9px;
+  padding: 8px 11px;
+  font-size: 0.75rem;
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 7px;
 }
 
 /* Visor Lightbox con Zoom */
